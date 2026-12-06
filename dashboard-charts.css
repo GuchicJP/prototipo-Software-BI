@@ -1,0 +1,52 @@
+/* Cuatro lecturas visuales en la sala ampliada. La serie toma la paleta activa. */
+.focus-overlay .focus-special-svg{overflow:visible}
+.focus-overlay .focus-special-svg :is(path,circle,polygon)[data-focus-point]{cursor:crosshair}
+.focus-overlay .focus-special-svg [data-focus-point]:focus-visible{outline:3px solid var(--dv-line);outline-offset:3px}
+.focus-overlay .focus-special-svg :is(.focus-gauge-value,.focus-sankey-total,.focus-sunburst-center){fill:var(--dv-text);font-family:'DM Sans',Arial,sans-serif;font-weight:800;font-variant-numeric:tabular-nums}
+.focus-overlay .focus-gauge-value{font-size:73px;letter-spacing:-.055em}
+.focus-overlay .focus-gauge-unit{font-size:14px;letter-spacing:.16em;font-weight:800}
+.focus-overlay .focus-gauge-reference{font-size:17px;fill:var(--dv-line);font-weight:700}
+.focus-overlay .focus-gauge-progress{filter:drop-shadow(0 0 9px var(--dv-line))}
+.focus-overlay .focus-radar-label{font-size:17px;font-weight:700}
+.focus-overlay .focus-radar-legend text{font-size:17px}
+.focus-overlay .focus-radar-legend .focus-radar-note{font-size:14px;fill:var(--dv-soft)}
+.focus-overlay .focus-radar-current{filter:drop-shadow(0 0 9px var(--dv-series-1))}
+.focus-overlay .focus-sankey-heading{font-size:14px;letter-spacing:.13em;font-weight:800}
+.focus-overlay .focus-sankey-total{font-size:20px}
+.focus-overlay .focus-sankey-label,.focus-overlay .focus-sunburst-label{font-size:17px;font-weight:700}
+.focus-overlay .focus-sankey-value,.focus-overlay .focus-sunburst-value{fill:var(--dv-text);font-size:17px;font-weight:700;font-variant-numeric:tabular-nums}
+.focus-overlay .focus-sankey-link{transition:fill-opacity .18s ease}
+.focus-overlay .focus-sankey-link:hover{fill-opacity:.95}
+.focus-overlay .focus-sunburst-center{font-size:29px;letter-spacing:-.04em}
+.focus-overlay .focus-sunburst-caption{font-size:13px;letter-spacing:.15em;font-weight:800}
+.focus-overlay .focus-sunburst-segment{transition:opacity .18s ease}
+.focus-overlay .focus-sunburst-segment:hover{opacity:.72}
+@media(prefers-reduced-motion:no-preference){
+  .focus-overlay .focus-gauge-progress{stroke-dasharray:100;animation:focus-gauge-reveal .85s cubic-bezier(.16,1,.3,1) both}
+  .focus-overlay .focus-radar-current,.focus-overlay .focus-radar-previous{transform-box:fill-box;transform-origin:center;animation:focus-radar-reveal .65s cubic-bezier(.16,1,.3,1) both}
+  .focus-overlay .focus-radar-current{animation-delay:.14s}
+  .focus-overlay .focus-sankey-link{animation:focus-flow-reveal .7s ease-out both}
+  .focus-overlay .focus-sankey-link:nth-of-type(2){animation-delay:.07s}
+  .focus-overlay .focus-sankey-link:nth-of-type(3){animation-delay:.14s}
+  .focus-overlay .focus-sankey-link:nth-of-type(4){animation-delay:.21s}
+  .focus-overlay .focus-sankey-link:nth-of-type(5){animation-delay:.28s}
+  .focus-overlay .focus-sunburst-segment{transform-box:fill-box;transform-origin:center;animation:focus-sector-reveal .48s ease-out both}
+  .focus-overlay .focus-sunburst-segment:nth-of-type(2){animation-delay:.06s}
+  .focus-overlay .focus-sunburst-segment:nth-of-type(3){animation-delay:.12s}
+  .focus-overlay .focus-sunburst-segment:nth-of-type(4){animation-delay:.18s}
+  .focus-overlay .focus-sunburst-segment:nth-of-type(5){animation-delay:.24s}
+  .focus-overlay .focus-sunburst-segment:nth-of-type(6){animation-delay:.3s}
+}
+@keyframes focus-gauge-reveal{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}
+@keyframes focus-radar-reveal{from{opacity:0;transform:scale(.78)}to{opacity:1;transform:scale(1)}}
+@keyframes focus-flow-reveal{from{opacity:0;transform:translateX(-15px)}to{opacity:1;transform:none}}
+@keyframes focus-sector-reveal{from{opacity:0;transform:scale(.91)}to{opacity:1;transform:scale(1)}}
+@media(max-width:430px){
+  .focus-overlay .focus-gauge-svg{width:100%;max-width:100%;height:auto}
+  .focus-overlay .focus-radar-svg{width:640px}
+  .focus-overlay .focus-sankey-svg,.focus-overlay .focus-sunburst-svg{width:760px}
+  .focus-overlay .focus-chart-surface:has(.focus-gauge-svg) .focus-chart-foot span:last-child::after{content:none}
+}
+@media(prefers-reduced-motion:reduce){
+  .focus-overlay .focus-special-svg :is(.focus-gauge-progress,.focus-radar-current,.focus-radar-previous,.focus-sankey-link,.focus-sunburst-segment){animation:none!important}
+}

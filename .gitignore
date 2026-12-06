@@ -1,0 +1,14 @@
+# Archivos locales y cachés
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+node_modules/
+.DS_Store
+Thumbs.db
+*.log
+
+# Configuración privada
+.env
+.env.*
+!.env.example

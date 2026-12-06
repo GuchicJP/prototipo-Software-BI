@@ -1,0 +1,42 @@
+/* Directorio compacto inspirado en la referencia de gestión de roles. */
+body[data-theme] #view .module-layout[data-page="usuarios"] .user-directory{padding:26px;background:#fff;border:1px solid #e1e9e9;border-top:3px solid #43aa8b;border-radius:10px}
+body[data-theme] #view .user-directory .user-directory-heading{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-bottom:20px;margin-bottom:0;border-bottom:0}.user-directory-heading h2{margin:0 0 5px}.user-directory-heading small{display:block}.user-search{display:block;position:relative;flex:0 1 320px}.user-search-label{display:block;color:#536d76;font-size:12px;font-weight:700;margin-bottom:5px}.user-search input{width:100%;height:44px;padding:0 14px;border:1px solid #dbe6e9;border-radius:7px;background:#f8fafb;color:#1b3949;font:inherit}.user-search input:focus-visible{outline:3px solid #90be6d;outline-offset:2px}.user-directory-columns,.user-directory-row summary{display:grid;grid-template-columns:minmax(190px,1.2fr) minmax(110px,.65fr) minmax(240px,1.55fr) 80px 25px;align-items:center;gap:14px}.user-directory-columns{padding:12px 18px;color:#71858c;font-size:10px;font-weight:800;letter-spacing:.06em}.user-directory-list{display:grid;gap:5px}.user-directory-row{background:#f4f7f7;border:1px solid #edf2f1;border-radius:6px}.user-directory-row:nth-child(odd){background:#eaf4ef}.user-directory-row[hidden]{display:none}.user-directory-row summary{list-style:none;cursor:pointer;padding:13px 18px;min-height:68px}.user-directory-row summary::-webkit-details-marker{display:none}.user-directory-row summary:focus-visible{outline:3px solid #277da1;outline-offset:2px}.user-identity{min-width:0}.user-identity strong,.user-identity small{display:block;overflow-wrap:anywhere}.user-identity strong{font-size:13px;color:#203c4b}.user-identity small{margin-top:3px}.user-role{font-size:12px;font-weight:700;color:#405c69}.user-chip-list{display:flex;flex-wrap:wrap;gap:5px}.user-permission-chip{display:inline-flex;align-items:center;border-radius:5px;padding:5px 7px;font-size:10px;font-weight:800;background:#d9edf3;color:#19556d}.chip-kpis{background:#fce9b6;color:#694c0e}.chip-reportes{background:#d5efe2;color:#1f624d}.chip-integraciones{background:#fbe1cf;color:#84400e}.chip-usuarios{background:#e4e9f2;color:#364c6c}.user-no-access{font-size:11px;color:#617782}.user-status{font-size:11px;font-weight:800;color:#246c4f}.user-status.is-inactive{color:#99541b}.user-chevron{font-size:19px;color:#47616c;text-align:right}.user-directory-row[open] .user-chevron{transform:rotate(180deg)}.user-row-details{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:17px 18px;border-top:1px solid #dbe7e3;background:white}.user-row-details strong{font-size:12px;color:#284957}.user-row-details p{margin:4px 0;color:#536d76;font-size:12px}.user-row-details small{color:#657e86}.user-row-actions{display:flex;flex-wrap:wrap;gap:8px}.user-directory-empty,.user-directory-note{font-size:12px;color:#5b737b;margin:18px 0 0}.user-directory-empty[hidden]{display:none}
+@media(max-width:1050px){.user-directory-columns,.user-directory-row summary{grid-template-columns:minmax(160px,1fr) 105px minmax(180px,1.1fr) 65px 18px;gap:8px}.user-permission-chip{font-size:10px}}
+@media(max-width:760px){body[data-theme] #view .user-directory .user-directory-heading{align-items:stretch;flex-direction:column}.user-search{flex:auto}.user-directory-columns{display:none}.user-directory-row summary{grid-template-columns:minmax(0,1fr) auto auto;gap:9px}.user-identity{grid-column:1}.user-role{grid-column:1;grid-row:2}.user-chip-list{grid-column:1/-1;grid-row:3}.user-status{grid-column:2;grid-row:1}.user-chevron{grid-column:3;grid-row:1}.user-row-details{align-items:flex-start;flex-direction:column}.user-row-actions{width:100%}}
+/* Gestión de usuarios: composición neutra y compacta. */
+body[data-theme] #view .module-layout[data-page="usuarios"]{background:#f5f6f6}
+body[data-theme] #view .module-layout[data-page="usuarios"] .module-layout-intro{padding-top:24px}
+body[data-theme] #view .module-layout[data-page="usuarios"] .module-layout-intro .page-header h1{font-size:28px}
+body[data-theme] #view .module-layout[data-page="usuarios"] .module-layout-tabs{margin-top:20px}
+body[data-theme] #view .module-layout[data-page="usuarios"] .module-layout-body{padding-top:24px}
+body[data-theme] #view .module-layout[data-page="usuarios"] .role-welcome{display:none}
+body[data-theme] #view .module-layout[data-page="usuarios"] .user-directory{padding:24px;background:#fff;border:1px solid #e5e9e8;border-top:1px solid #e5e9e8;border-radius:6px;box-shadow:none}
+body[data-theme] #view .user-directory .user-directory-heading{padding-bottom:12px}
+.user-directory-columns{padding:12px 16px;color:#697773}
+.user-directory-list{gap:4px}.user-directory-row,.user-directory-row:nth-child(odd){background:#f4f5f4;border:1px solid transparent;border-radius:3px}.user-directory-row:hover,.user-directory-row[open]{background:#eaf3ef;border-color:#d6e9df}.user-directory-row summary{min-height:60px;padding:10px 16px}.user-permission-chip,.chip-kpis,.chip-reportes,.chip-integraciones,.chip-usuarios{background:#e1efe8;color:#28674e;border-radius:4px;font-weight:700}.user-status{color:#28674e}.user-status.is-inactive{color:#65736d}.user-chevron{color:#617570}.user-directory-note{color:#6f7e79}.user-row-details{border-color:#dfe9e4}
+body[data-theme] #view .module-layout[data-page="usuarios"] .section-top>.panel{border-top:1px solid #e5e9e8;box-shadow:none}
+@media(max-width:760px){body[data-theme] #view .module-layout[data-page="usuarios"] .user-directory{padding:18px}.user-directory-row summary{min-height:0;padding:12px}}
+/* Gestión integrada: directorio y recuperación forman una sola superficie. */
+body[data-theme] #view .module-layout[data-page="usuarios"]{background:#fff}
+body[data-theme] #view .module-layout[data-page="usuarios"] .module-layout-body{background:#fff;padding-top:24px}
+body[data-theme] #view .module-layout[data-page="usuarios"] .user-directory,
+body[data-theme] #view .module-layout[data-page="usuarios"] .section-top>.panel{background:transparent;border:0;border-radius:0;box-shadow:none;padding:0}
+body[data-theme] #view .module-layout[data-page="usuarios"] .section-top{margin-top:36px;padding-top:24px;border-top:1px solid #e1e7e4}
+body[data-theme] #view .module-layout[data-page="usuarios"] .section-top>.panel>.panel-head{padding:0 0 16px;margin:0;border-bottom:1px solid #e1e7e4}
+body[data-theme] #view .module-layout[data-page="usuarios"] .user-directory .user-directory-heading{padding:0 0 18px}
+.user-directory-columns{padding:12px 16px;border-bottom:1px solid #e3e8e6}
+.user-directory-list{gap:0}
+.user-directory-row,.user-directory-row:nth-child(odd){background:transparent;border:0;border-bottom:1px solid #e5eae7;border-radius:0}
+.user-directory-row:hover,.user-directory-row[open]{background:#f4f8f6;border-color:#e5eae7}
+.user-directory-row summary{padding:13px 16px}
+.user-row-details{background:#f8faf9;border:0;border-top:1px solid #e5eae7;padding:16px}
+body[data-theme] #view .module-layout[data-page="usuarios"] .section-top tbody tr:nth-child(even){background:transparent}
+body[data-theme] #view .module-layout[data-page="usuarios"] .section-top th{background:transparent;color:#62736b;border-bottom:1px solid #e1e7e4}
+@media(max-width:760px){body[data-theme] #view .module-layout[data-page="usuarios"] .user-directory{padding:0}.user-directory-row summary{padding:13px 6px}}
+body[data-theme] #view .module-layout[data-page="usuarios"] .module-layout-body .user-directory.panel,body[data-theme] #view .module-layout[data-page="usuarios"] .module-layout-body .section-top>.panel{border:0;border-radius:0;box-shadow:none}
+/* Cada módulo conserva un color propio en todas las filas. */
+.user-permission-chip.chip-dashboards{background:#d9edf3;color:#19556d}
+.user-permission-chip.chip-kpis{background:#fce9b6;color:#694c0e}
+.user-permission-chip.chip-reportes{background:#d5efe2;color:#1f624d}
+.user-permission-chip.chip-integraciones{background:#fbe1cf;color:#84400e}
+.user-permission-chip.chip-usuarios{background:#e4e9f2;color:#364c6c}

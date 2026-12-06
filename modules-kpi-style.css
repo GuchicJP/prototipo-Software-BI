@@ -1,0 +1,17 @@
+/* Tarjetas y secciones de los módulos, siguiendo el estilo de KPI. */
+body[data-theme] #view .module-layout:not([data-page="dashboards"]):not([data-page="kpis"]) .metrics .metric:nth-child(n){--tile:#277da1;--tile-text:#fff;background:var(--tile);color:var(--tile-text);border:0;border-radius:8px;box-shadow:0 4px 14px #23404b18;min-height:130px;padding:18px 20px;display:flex;flex-direction:column;justify-content:center;gap:8px}
+body[data-theme] #view .module-layout:not([data-page="dashboards"]):not([data-page="kpis"]) .metrics .metric:nth-child(6n+2){--tile:#43aa8b;--tile-text:#103a33}
+body[data-theme] #view .module-layout:not([data-page="dashboards"]):not([data-page="kpis"]) .metrics .metric:nth-child(6n+3){--tile:#f9c74f;--tile-text:#42310c}
+body[data-theme] #view .module-layout:not([data-page="dashboards"]):not([data-page="kpis"]) .metrics .metric:nth-child(6n+4){--tile:#577590;--tile-text:#fff}
+body[data-theme] #view .module-layout:not([data-page="dashboards"]):not([data-page="kpis"]) .metrics .metric:nth-child(6n+5){--tile:#f9844a;--tile-text:#3f2719}
+body[data-theme] #view .module-layout:not([data-page="dashboards"]):not([data-page="kpis"]) .metrics .metric:nth-child(6n){--tile:#90be6d;--tile-text:#203819}
+body[data-theme] #view .module-layout:not([data-page="dashboards"]):not([data-page="kpis"]) .metrics .metric :is(strong,.metric-head,.metric-foot,.metric-foot span){color:var(--tile-text);background:transparent;border:0;padding:0;margin:0;line-height:1.35}
+body[data-theme] #view .module-layout:not([data-page="dashboards"]):not([data-page="kpis"]) .metrics .metric strong{font-size:clamp(22px,2vw,30px);overflow-wrap:anywhere}
+body[data-theme] #view .module-layout:not([data-page="dashboards"]):not([data-page="kpis"]) .metrics .metric-head{font-weight:800;text-transform:uppercase;letter-spacing:.035em;font-size:12px}
+body[data-theme] #view .module-layout:not([data-page="dashboards"]):not([data-page="kpis"]) .metrics .metric-foot{font-size:12px}
+body[data-theme] #view .module-layout:not([data-page="dashboards"]):not([data-page="kpis"]) .panel{border-top:3px solid #26495a;box-shadow:0 4px 14px #23404b0d}
+body[data-theme] #view .module-layout:not([data-page="dashboards"]):not([data-page="kpis"]) .panel-head h2{color:#1b3949}
+body[data-theme] #view .module-layout:not([data-page="dashboards"]):not([data-page="kpis"]) .metrics .metric:before{display:none}
+body[data-theme] #view .module-layout:not([data-page="dashboards"]):not([data-page="kpis"]) .metrics .metric :is(.metric-head,strong,.metric-foot){width:100%;max-width:none;min-height:0;display:block;text-align:left}
+body[data-theme] #view .module-layout:not([data-page="dashboards"]):not([data-page="kpis"]) .metrics{grid-template-columns:repeat(auto-fit,minmax(190px,1fr));justify-content:stretch;gap:15px}
+@media(max-width:500px){body[data-theme] #view .module-layout:not([data-page="dashboards"]):not([data-page="kpis"]) .metrics{grid-template-columns:1fr}}

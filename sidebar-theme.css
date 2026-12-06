@@ -1,0 +1,66 @@
+.sidebar{background:var(--sidebar-color,#183b4b);color:var(--sidebar-text,#fff)}
+.sidebar::before{background:var(--sidebar-color,#183b4b)}
+.sidebar .workspace{background:var(--sidebar-panel,#ffffff10);border-color:var(--sidebar-border,#ffffff24);color:var(--sidebar-text,#fff)}
+.sidebar .workspace small,.sidebar .sidebar-footer small,.sidebar .nav-title{color:var(--sidebar-muted,#c2d5d7)}
+.sidebar nav button{color:var(--sidebar-text,#fff)}
+.sidebar nav button:hover{background:var(--sidebar-hover,#ffffff17);color:var(--sidebar-text,#fff)}
+.sidebar nav button.active{background:var(--sidebar-active,#277da1);color:var(--sidebar-active-text,#fff);box-shadow:inset 3px 0 var(--sidebar-accent,#f9c74f)}
+.sidebar .sidebar-footer{border-color:var(--sidebar-border,#ffffff26)}
+.sidebar .chevron{color:var(--sidebar-muted,#c2d5d7)}
+.sidebar-color-controls{display:flex;align-items:end;gap:16px;flex-wrap:wrap}
+.sidebar-color-controls label{display:grid;gap:7px;font-size:11px;font-weight:700;color:var(--ink)}
+.sidebar-color-controls input[type=color]{width:76px;height:42px;padding:3px;border:1px solid var(--line);border-radius:8px;background:#fff;cursor:pointer}
+.sidebar-color-controls input[type=text]{width:130px;text-transform:uppercase}
+.sidebar-color-presets{display:grid;grid-template-columns:repeat(auto-fit,minmax(112px,1fr));gap:11px;margin:16px 0 21px}
+.sidebar-color-preset{display:grid;justify-items:center;gap:7px;min-width:0;padding:9px 7px 10px;border:1px solid #dce5e8;border-radius:12px;background:#fff;color:#294453;box-shadow:0 3px 12px #1b42540a;cursor:pointer;text-align:center}
+.sidebar-color-preset:hover{border-color:var(--ui-accent,#277da1);transform:translateY(-1px)}
+.sidebar-color-preset[aria-pressed=true]{border:2px solid var(--ui-accent,#277da1);padding:8px 6px 9px;box-shadow:0 0 0 2px var(--ui-soft,#e7f3f5)}
+.sidebar-color-preset svg{display:block;width:100%;max-width:100px;height:auto;overflow:visible}
+.sidebar-color-preset .preview-back{fill:var(--preview-tint,#f1f3f4)}
+.sidebar-color-preset .preview-header{fill:var(--preview-color,#183b4b)}
+.sidebar-color-preset .preview-chart-fill{fill:var(--preview-color,#183b4b);opacity:.32}
+.sidebar-color-preset .preview-chart-line{stroke:var(--preview-color,#183b4b)}
+.sidebar-color-preset .preview-logo{fill:#fff;opacity:.9}
+.sidebar-color-preset .preview-caption{display:block;font-size:10px;font-weight:700;line-height:1.2}
+.sidebar-color-preset .preview-hex{display:block;color:#70838d;font-size:9px;line-height:1}
+.sidebar-color-current{display:inline-flex;align-items:center;gap:8px;color:var(--muted);font-size:11px}
+.sidebar-color-current i{width:16px;height:16px;border-radius:4px;background:var(--sidebar-color,#183b4b);border:1px solid #0002}
+.sidebar-color-error{min-height:18px;margin:8px 0 0;color:#b84040;font-size:11px}
+@media(max-width:600px){.sidebar-color-presets{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* El lienzo y las superficies reciben una versión suave del color de navegación. */
+body,body[data-theme],body[data-theme] .main,body[data-theme] .footer{background:var(--ui-canvas,#f1f6f7)}
+body[data-theme] .footer{border-color:var(--ui-line,#dce7e9)}
+body[data-theme] #view .page-header{background:var(--ui-soft,#e7f3f5);border-left-color:var(--sidebar-color,#183b4b)}
+body[data-theme] #view :is(.panel,.viz-card,.list-card):not(.board-card){background:var(--ui-surface,#fff);border-color:var(--ui-line,#dce7e9)}
+body[data-theme] #view :is(.detail-box,.source-label,.builder-banner,.insight-card){background:var(--ui-soft,#e7f3f5)}
+body[data-theme] #view .filters{background:var(--ui-soft,#e7f3f5);border-color:var(--ui-line,#dce7e9)}
+body[data-theme] #view :is(.role-welcome,.viz-head){background:var(--ui-soft,#e7f3f5)}
+body[data-theme] #view .btn.primary{background:var(--ui-accent,#277da1);border-color:var(--ui-accent,#277da1);color:#fff}
+body[data-theme] #view .btn.primary:hover{background:var(--ui-accent-hover,#205f7a);border-color:var(--ui-accent-hover,#205f7a)}
+body[data-theme] #view :is(.table-action,.eyebrow,.summary-overline){color:var(--ui-accent,#277da1)}
+body[data-theme] #view .reference-summary{background:var(--ui-surface,#fff)}
+body[data-theme] #view :is(.summary-intro,.reference-toolbar,.reference-extra){background:var(--ui-soft,#e7f3f5)}
+body[data-theme] #view .reference-grid{background:var(--ui-surface,#fff)}
+body[data-theme] #view .summary-tabs a.active{border-bottom-color:var(--ui-accent,#277da1);color:var(--ui-accent,#277da1)}
+body[data-theme] #view .module-layout[data-page],body[data-theme] #view .module-layout[data-page] .module-layout-body{background:var(--ui-canvas,#f1f6f7)}
+body[data-theme] #view .module-layout-intro{background:var(--ui-soft,#e7f3f5);border-color:var(--ui-line,#dce7e9)}
+body[data-theme] #view .module-layout-tabs a.active{border-bottom-color:var(--ui-accent,#277da1);color:var(--ui-accent,#277da1)}
+
+/* La pantalla de acceso comparte el tema elegido aunque no haya una sesión activa. */
+#access-screen,#access-screen .access-main{background:var(--ui-canvas,#f1f6f7)}
+#access-screen .access-story{background:var(--sidebar-color,#183b4b);color:var(--sidebar-text,#fff)}
+#access-screen .access-story h1{color:var(--sidebar-text,#fff)}
+#access-screen .access-story p,#access-screen .access-story small{color:var(--sidebar-text,#fff);opacity:.84}
+#access-screen .access-story .access-overline{color:var(--login-story-accent,#a5dbc9)}
+#access-screen .access-dots i:nth-child(1){background:var(--login-dot-1,#769ba6)}
+#access-screen .access-dots i:nth-child(2){background:var(--login-dot-2,#92aeb6)}
+#access-screen .access-dots i:nth-child(3){background:var(--login-dot-3,#aec1c7)}
+#access-screen .access-dots i:nth-child(4){background:var(--login-dot-4,#cad4d7)}
+#access-screen .access-dots i:nth-child(5){background:var(--login-dot-5,#e6e8e9)}
+#access-screen .access-main .access-overline,#access-screen .text-link{color:var(--ui-accent,#277da1)}
+#access-screen .access-main .btn.primary{background:var(--ui-accent,#277da1);border-color:var(--ui-accent,#277da1);color:#fff}
+#access-screen .access-main .btn.primary:hover{background:var(--ui-accent-hover,#205f7a);border-color:var(--ui-accent-hover,#205f7a)}
+#access-screen .access-message{background:var(--ui-soft,#e7f3f5);color:#183044;border-left:3px solid var(--sidebar-color,#183b4b)}
+#access-screen .access-notice{border-left-color:var(--sidebar-color,#183b4b);background:#fff}
+#access-screen .access-form-wrap .input{border-color:var(--ui-line,#dce7e9)}

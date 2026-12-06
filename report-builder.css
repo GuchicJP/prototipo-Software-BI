@@ -1,0 +1,7 @@
+.builder-month-donut .donut>div{width:88px;height:88px;padding:8px;text-align:center}
+.builder-month-donut .donut small{font-size:10px!important;line-height:1.15!important}
+.builder-month-donut .donut b{display:block;max-width:100%;font:800 17px/1.15 Manrope,sans-serif;letter-spacing:-.02em;white-space:nowrap;color:#183044}
+.builder-month-donut .donut-legend{min-width:112px;gap:7px}
+.builder-month-donut .donut-legend span{display:grid;grid-template-columns:8px minmax(24px,1fr) auto;align-items:center;gap:7px}
+.builder-month-donut .donut-legend b{white-space:nowrap}
+@media(max-width:440px){.builder-month-donut{gap:12px}.builder-month-donut .donut{width:128px;height:128px}.builder-month-donut .donut>div{width:80px;height:80px}.builder-month-donut .donut b{font-size:15px}}

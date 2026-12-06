@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 82" role="img" aria-labelledby="title desc">
+  <title id="title">Nexo Financiero</title>
+  <desc id="desc">Isotipo geométrico en forma de N junto al nombre Nexo Financiero</desc>
+  <g aria-hidden="true">
+    <!-- Contorno único: asta izquierda, diagonal y asta derecha forman una N completa. -->
+    <path fill="#18364B" d="M14 10h15l36 35V10h15v60H65L29 35v35H14z"/>
+    <!-- La diagonal conserva el ángulo del modelo y queda unida a ambas astas. -->
+    <path fill="#277DA1" d="M29 10h10l26 25v15L29 23z"/>
+    <!-- Acento sobre el asta derecha, sin interrumpir la silueta. -->
+    <path fill="#4D908E" d="M65 10h15v12H65z"/>
+  </g>
+  <g fill="#18364B" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-weight="750">
+    <text x="101" y="37" font-size="31" letter-spacing="-1.5">Nexo</text>
+    <text x="101" y="66" font-size="25" font-weight="500" letter-spacing="-0.8">Financiero</text>
+  </g>
+</svg>

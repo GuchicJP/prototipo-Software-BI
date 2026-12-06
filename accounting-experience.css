@@ -1,0 +1,103 @@
+/* Un archivo de documentos contables con el acento y las superficies de Configuración. */
+:root {
+  --accounting-accent:var(--ui-accent,#183b4b);--accounting-soft:var(--ui-soft,#e4eef2);
+  --accounting-line:var(--ui-line,#dce7e9);--accounting-ink:var(--system-ink,#192c47);
+  --accounting-body:#4b6274;--accounting-muted:#65798a;--accounting-paper:var(--ui-surface,#fff);
+  --accounting-success:#197058;--accounting-success-soft:#e7f4ee;
+  --accounting-pending:#8c5b12;--accounting-pending-soft:#fff3dc;
+}
+.accounting-documents-section {min-width:0}
+body[data-module="contabilidad"][data-theme] #view .module-layout .module-layout-body .accounting-documents-section .panel-head {background:transparent;border:0;padding:0;margin:0 0 20px}
+body[data-module="contabilidad"][data-theme] #view .module-layout .module-layout-body .accounting-documents-section .panel-head h2 {font:400 28px/1.2 'Keystone Local',Georgia,serif;color:var(--accounting-ink);letter-spacing:-.02em;margin:0 0 7px}
+body[data-module="contabilidad"][data-theme] #view .module-layout .module-layout-body .accounting-documents-section .panel-head small {font-size:11px;line-height:1.6;color:var(--accounting-muted)}
+.accounting-document-archive svg,.accounting-receipt-detail svg {width:18px;height:18px;flex-shrink:0}
+.accounting-document-toolbar {display:flex;align-items:center;justify-content:space-between;gap:17px;padding:15px 18px;border:1px solid var(--accounting-line);border-radius:9px;background:var(--accounting-paper)}
+.accounting-document-filters {display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+.accounting-document-filters>button {display:flex;align-items:center;gap:7px;padding:8px 10px;border:1px solid transparent;border-radius:6px;background:transparent;color:var(--accounting-muted);font:600 11px 'DM Sans',Arial,sans-serif;cursor:pointer}
+.accounting-document-filters>button>span {display:grid;place-items:center;min-width:18px;height:18px;padding:0 4px;border-radius:4px;font-size:9px;background:var(--accounting-soft);color:var(--accounting-accent);font-variant-numeric:tabular-nums}
+.accounting-document-filters>button[aria-pressed="true"] {background:var(--accounting-soft);border-color:var(--accounting-line);color:var(--accounting-accent)}
+.accounting-document-filters>button:hover {color:var(--accounting-accent);border-color:var(--accounting-line)}
+.accounting-document-search {display:flex;align-items:center;gap:8px;padding:10px 12px;width:280px;min-width:0;border:1px solid var(--accounting-line);border-radius:6px;color:var(--accounting-muted);background:var(--accounting-paper)}
+.accounting-document-search svg {width:15px;height:15px}
+body[data-module="contabilidad"] #view #accounting-document-query {width:100%;min-width:0;padding:0;border:0;border-radius:0;background:transparent;color:var(--accounting-ink);font:11px/1.5 'DM Sans',Arial,sans-serif;box-shadow:none}
+#accounting-document-query::placeholder {color:var(--accounting-muted);opacity:1}
+#accounting-document-query:focus-visible {outline:0}
+.accounting-document-search:focus-within {outline:2px solid var(--accounting-accent);outline-offset:2px}
+.accounting-document-caption {display:flex;align-items:center;justify-content:space-between;gap:16px;padding:17px 2px 20px;font-size:10px;line-height:1.5;color:var(--accounting-muted)}
+.accounting-document-caption>span:first-child {font-weight:600;color:var(--accounting-accent)}
+.accounting-document-grid {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.accounting-document {position:relative;isolation:isolate;display:flex;flex-direction:column;align-items:stretch;min-width:0;min-height:348px;padding:22px 23px 21px;border:0;background:transparent;color:var(--accounting-ink);text-align:left;font-family:'DM Sans',Arial,sans-serif;clip-path:polygon(0 0,85.4% 0,100% 11.7%,100% 100%,0 100%);cursor:pointer;transition:transform .2s ease-out;-webkit-tap-highlight-color:transparent}
+.accounting-document:hover {transform:translateY(-3px)}
+.accounting-document-archive .accounting-paper-frame {position:absolute;inset:0;z-index:-1;width:100%;height:100%;pointer-events:none}
+.accounting-paper-outline {fill:var(--accounting-paper);stroke:var(--accounting-line);stroke-width:1.3;stroke-linejoin:round}
+.accounting-paper-fold {fill:var(--accounting-soft);stroke:var(--accounting-accent);stroke-width:1.1;stroke-linejoin:round}
+.accounting-document:is(:hover,:focus-visible) .accounting-paper-outline {stroke:var(--accounting-accent);stroke-width:2.4}
+.accounting-document:focus-visible {outline:3px solid var(--accounting-accent);outline-offset:3px}
+.accounting-document-heading {display:flex;align-items:center;gap:6px;font-size:8px;line-height:1.4;font-weight:700;letter-spacing:.06em;color:var(--accounting-accent);padding-right:20px;padding-bottom:14px;border-bottom:1px solid var(--accounting-line);margin-bottom:18px}
+.accounting-document-heading svg {width:18px;height:18px}
+.accounting-document-type {font-size:10px;line-height:1.5;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--accounting-accent)}
+.accounting-document-number {display:block;font-size:19px;line-height:1.3;letter-spacing:-.025em;font-weight:600;color:var(--accounting-ink);margin-top:5px;overflow-wrap:anywhere}
+.accounting-document-party {display:block;min-height:37px;margin:10px 0 0;font-size:12px;line-height:1.55;color:var(--accounting-body);overflow-wrap:anywhere}
+.accounting-document-fields {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:13px;padding-top:14px;margin-top:13px;border-top:1px solid var(--accounting-line)}
+body[data-module="contabilidad"] #view .accounting-document-fields small {display:block;font-size:9px;line-height:1.5;color:var(--accounting-muted)}
+.accounting-document-fields strong {display:block;font-size:10px;line-height:1.5;font-weight:600;color:var(--accounting-ink);margin-top:4px;overflow-wrap:anywhere}
+.accounting-document-amount {display:block;margin:19px 0 12px}
+body[data-module="contabilidad"] #view .accounting-document-amount>small {display:block;font-size:9px;line-height:1.5;color:var(--accounting-muted)}
+.accounting-document-amount>strong {display:block;font-size:26px;line-height:1.2;letter-spacing:-.04em;font-weight:600;color:var(--accounting-ink);margin-top:5px;font-variant-numeric:tabular-nums}
+.accounting-receipt-status {display:inline-flex;align-items:center;gap:5px;align-self:start;max-width:100%;padding:5px 7px;background:var(--accounting-soft);border-radius:4px;color:var(--accounting-accent);font-size:9px;font-weight:700;line-height:1.4}
+.accounting-receipt-status.is-validated {color:var(--accounting-success);background:var(--accounting-success-soft)}
+.accounting-receipt-status.is-pending {color:var(--accounting-pending);background:var(--accounting-pending-soft)}
+.accounting-receipt-status svg {width:12px;height:12px}
+.accounting-document-footer {display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:auto;padding-top:15px;border-top:1px solid var(--accounting-line);font-size:10px;font-weight:700;line-height:1.5;color:var(--accounting-accent)}
+.accounting-document>.accounting-receipt-status {margin-bottom:17px}
+.accounting-document-footer svg {width:14px;height:14px}
+.accounting-document-filters>button:focus-visible,.accounting-document-empty>button:focus-visible {outline:3px solid var(--accounting-accent);outline-offset:3px}
+.accounting-document-empty {display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:36px 20px;border:1px dashed var(--accounting-line);border-radius:8px;background:var(--accounting-paper);color:var(--accounting-muted)}
+.accounting-document-empty>svg {width:32px;height:32px;margin-bottom:18px}
+.accounting-document-empty h3 {font-size:18px;font-weight:600;color:var(--accounting-ink);margin:0}
+body[data-module="contabilidad"] #view .accounting-document-empty p {font-size:12px;line-height:1.6;color:var(--accounting-muted);margin:11px 0 19px}
+.accounting-document-empty>button {padding:10px 13px;border:1px solid var(--accounting-line);border-radius:5px;background:var(--accounting-soft);color:var(--accounting-accent);font-size:11px;font-weight:700;cursor:pointer}
+.accounting-sr-only {position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+/* La ficha de consulta conserva los datos y la acción de validación existente. */
+body[data-theme] #modal .modal.accounting-receipt-modal {width:min(980px,100%);max-height:calc(100dvh - 2 * var(--tablet-inset,24px) - 40px);padding:26px 30px;border-top:3px solid var(--accounting-accent)}
+body[data-theme] #modal .accounting-receipt-modal #modal-title {font-size:24px;margin-bottom:22px}
+.accounting-receipt-hero {display:flex;align-items:center;gap:18px;padding:22px;border:1px solid var(--accounting-line);border-radius:5px;background:var(--accounting-soft)}
+.accounting-receipt-emblem {display:grid;place-items:center;width:55px;height:69px;flex-shrink:0;border:1px solid var(--accounting-accent);background:var(--accounting-paper);color:var(--accounting-accent);clip-path:polygon(0 0,72% 0,100% 23%,100% 100%,0 100%)}
+.accounting-receipt-emblem svg {width:29px;height:29px}
+.accounting-receipt-hero>div {min-width:0}
+.accounting-receipt-hero>div:nth-child(2) {flex:1}
+.accounting-receipt-kicker {font-size:10px;line-height:1.5;color:var(--accounting-body)}
+body #modal .accounting-receipt-hero h3 {font:600 29px/1.2 'DM Sans',Arial,sans-serif;letter-spacing:-.035em;color:var(--accounting-ink);margin:6px 0 8px;overflow-wrap:anywhere}
+body #modal .accounting-receipt-hero p {font-size:12px;line-height:1.6;color:var(--accounting-body);margin:0;overflow-wrap:anywhere}
+.accounting-receipt-total {text-align:right}
+.accounting-receipt-total small {display:block;font-size:8px;line-height:1.5;letter-spacing:.08em;color:var(--accounting-body)}
+.accounting-receipt-total strong {display:block;font-size:28px;line-height:1.3;letter-spacing:-.04em;font-weight:600;color:var(--accounting-ink);margin-top:6px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.accounting-receipt-state {display:flex;align-items:center;gap:13px;padding:19px 1px;border-bottom:1px solid var(--accounting-line)}
+.accounting-receipt-state>span:last-child {font-size:11px;line-height:1.6;color:var(--accounting-body)}
+.accounting-receipt-detail-grid {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;padding:27px 2px}
+.accounting-receipt-detail-grid section {min-width:0}
+.accounting-receipt-detail-grid h4 {font-size:14px;font-weight:700;color:var(--accounting-ink);margin:0 0 15px}
+.accounting-receipt-facts {margin:0}
+.accounting-receipt-facts>div {display:grid;grid-template-columns:1fr 1.35fr;gap:17px;padding:12px 0;border-bottom:1px solid var(--accounting-line)}
+.accounting-receipt-facts dt {font-size:10px;line-height:1.6;color:var(--accounting-muted)}
+.accounting-receipt-facts dd {font-size:12px;line-height:1.6;font-weight:600;color:var(--accounting-ink);margin:0;overflow-wrap:anywhere}
+.accounting-receipt-attachment {padding:16px;margin-top:20px;border:1px dashed var(--accounting-line);border-radius:7px;background:var(--accounting-soft)}
+.accounting-receipt-attachment>span {display:flex;align-items:center;gap:6px;font-size:8px;line-height:1.5;font-weight:700;letter-spacing:.08em;color:var(--accounting-accent)}
+.accounting-receipt-attachment>span svg {width:14px;height:14px}
+.accounting-receipt-attachment>strong {display:block;font-size:12px;line-height:1.6;font-weight:600;color:var(--accounting-ink);margin-top:9px;overflow-wrap:anywhere}
+body #modal .accounting-receipt-attachment p {font-size:10px;line-height:1.6;color:var(--accounting-muted);margin:7px 0 0}
+.accounting-receipt-detail-footer {display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:20px;border-top:1px solid var(--accounting-line)}
+body #modal .accounting-receipt-detail-footer p {font-size:10px;line-height:1.7;max-width:31ch;color:var(--accounting-muted);margin:0}
+.accounting-receipt-detail-footer .modal-actions {margin:0;gap:8px;flex-wrap:wrap}
+@media(max-width:1150px) {.accounting-document-grid {grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}.accounting-document {padding:22px 21px 20px}}
+@media(max-width:850px) {.accounting-document-grid {grid-template-columns:repeat(2,minmax(0,1fr))}.accounting-document-toolbar {align-items:stretch;flex-direction:column;gap:15px;padding:15px}.accounting-document-search {width:100%}.accounting-receipt-hero {gap:13px}.accounting-receipt-total strong {font-size:24px}}
+@media(max-width:600px) {
+  body[data-module="contabilidad"][data-theme] #view .module-layout .module-layout-body .accounting-documents-section .panel-head h2 {font-size:25px}
+  body[data-module="contabilidad"][data-theme] #view .module-layout .module-layout-body .accounting-documents-section .panel-head small {font-size:10px}
+  .accounting-document-toolbar {padding:13px;gap:13px}.accounting-document-filters {gap:3px}.accounting-document-filters>button {font-size:10px;padding:7px 8px;gap:5px}.accounting-document-filters>button>span {font-size:8px;min-width:16px;height:16px}.accounting-document-search {padding:9px 10px}.accounting-document-caption {font-size:9px;padding:15px 1px 17px;gap:12px}
+  .accounting-document-grid {grid-template-columns:1fr;max-width:360px;margin:0 auto;gap:23px}.accounting-document {min-height:355px;padding:24px 26px 23px}.accounting-document-heading {font-size:8px;margin-bottom:29px}.accounting-document-number {font-size:22px}.accounting-document-party {font-size:13px;min-height:0}.accounting-document-fields {margin-top:16px;padding-top:16px}.accounting-document-fields strong {font-size:11px}.accounting-document-amount {margin-top:20px}.accounting-document-amount>strong {font-size:28px}.accounting-document-footer {font-size:11px;padding-top:15px}
+  body[data-theme] #modal .modal.accounting-receipt-modal {padding:20px 17px;max-height:calc(100dvh - 2 * var(--tablet-inset,12px) - 26px)}
+  body[data-theme] #modal .accounting-receipt-modal #modal-title {font-size:23px;margin-bottom:18px}
+  .accounting-receipt-hero {display:grid;grid-template-columns:40px minmax(0,1fr);padding:18px 13px;gap:12px}.accounting-receipt-emblem {width:40px;height:52px}.accounting-receipt-emblem svg {width:24px;height:24px}.accounting-receipt-kicker {font-size:9px}body #modal .accounting-receipt-hero h3 {font-size:23px}body #modal .accounting-receipt-hero p {font-size:11px}.accounting-receipt-total {grid-column:2;text-align:left;border-top:1px solid var(--accounting-line);padding-top:12px}.accounting-receipt-total strong {font-size:25px}.accounting-receipt-state {align-items:start;flex-direction:column;gap:10px}.accounting-receipt-detail-grid {grid-template-columns:1fr;gap:25px;padding:23px 1px}.accounting-receipt-facts dd {font-size:11px}.accounting-receipt-detail-footer {flex-direction:column;align-items:stretch;gap:15px}.accounting-receipt-detail-footer .modal-actions {justify-content:flex-start}.accounting-receipt-detail-footer .btn {font-size:11px}
+}
+@media(prefers-reduced-motion:reduce) {.accounting-document {transition:none;transform:none!important}}

@@ -1,0 +1,34 @@
+/* Navegación compacta y cabecera inspiradas en la estructura de la referencia. */
+@media(min-width:701px){body.rail-collapsed .sidebar{width:76px;padding-left:10px;padding-right:10px}body.rail-collapsed .main{margin-left:76px;width:calc(100% - 76px)}body.rail-collapsed .brand{width:52px;overflow:hidden;padding:0 0 20px}body.rail-collapsed .brand-logo{width:184px;max-width:none;height:auto;flex:none}body.rail-collapsed .workspace{justify-content:center;padding:8px 0}body.rail-collapsed .workspace>span:not(.avatar),body.rail-collapsed .nav-title,body.rail-collapsed .sidebar-footer>span:not(.avatar){display:none}body.rail-collapsed nav{margin-top:18px}body.rail-collapsed nav button{justify-content:center;font-size:0;padding:11px 0;gap:0}body.rail-collapsed nav button .ico{font-size:19px;width:24px}body.rail-collapsed .sidebar-footer{justify-content:center}.rail-toggle{display:grid;place-items:center}.sidebar,.main{transition:width .2s ease,margin-left .2s ease}}
+.sidebar{background:#183b4b;color:#fff;border-right:0}.workspace{background:#ffffff10;border-color:#ffffff24;color:white}.workspace small,.sidebar-footer small{color:#c2d5d7}.workspace .avatar{background:#d9f1ea;color:#285a4d}.nav-title{color:#aac3c8}nav button{color:#d9e8ea}nav button:hover{background:#ffffff17;color:white}nav button.active{background:#277da1;color:white;box-shadow:inset 3px 0 #f9c74f}.sidebar-footer{border-color:#ffffff26}.sidebar-footer .avatar{background:#dcecf0;color:#275c6c}.brand{background:#fff;border-radius:10px;padding:8px!important;margin:0 0 18px}.topbar{position:sticky;top:0;z-index:3;box-shadow:0 3px 16px #1d3a4a0c}.rail-toggle{border:0;background:#e7f2f4;color:#275c6c;border-radius:8px;width:36px;height:36px;margin-right:14px;font-size:17px;flex:none}.breadcrumbs{margin-right:auto}.filters{background:#dfecee;border:0;padding:10px 12px}.filter{background:white;border:1px solid #d3e1e4;color:#334e5b}.role-selector{background:#f1f6f6;padding:8px 10px;border-radius:8px}.sidebar nav{scrollbar-color:#759aa4 transparent}.rail-toggle:hover{background:#cde6e8}@media(max-width:700px){.rail-toggle{display:none}.sidebar{background:#183b4b}.sidebar.open{transform:translateX(0)}.topbar{position:sticky}.filters{border-radius:9px}.sidebar .brand{width:auto}.mobile-menu{display:block}}
+@media(prefers-reduced-motion:reduce){.sidebar,.main{transition:none}}
+
+/* Remate de marca sobre la cabecera, inspirado en la referencia. */
+@media (min-width:701px){
+ .sidebar{padding-top:12px}
+ .sidebar::before{content:"";position:absolute;left:0;top:0;width:calc(100% + 48px);height:72px;background:#183b4b;border-radius:0 0 48px 0;z-index:0;pointer-events:none}
+ .sidebar .brand{position:relative;z-index:1;height:48px;flex:none;display:flex;align-items:center;margin-bottom:18px}
+ .topbar{padding-left:68px}
+}
+.sidebar-footer .avatar.user,.top-avatar{border-radius:50%;overflow:hidden}
+#notifications{display:grid;place-items:center;border:0;background:transparent;box-shadow:none;color:#315b6b;padding:0}
+#notifications svg{width:22px;height:22px;display:block}
+#notifications:hover{color:#277da1}
+#notifications i{right:5px;top:5px;border:1px solid #fff;width:8px;height:8px}
+
+/* Cabecera y navegación con proporciones próximas a la referencia. */
+@media (min-width:701px){
+ body.rail-collapsed .sidebar::before{width:220px;border-radius:0 0 55px 0}
+ body.rail-collapsed .sidebar .brand{width:182px;overflow:visible}
+ body.rail-collapsed .sidebar .brand-logo{width:166px;max-width:none}
+ body.rail-collapsed .topbar{padding-left:164px}
+ .breadcrumbs{font-size:12px;white-space:nowrap}
+ .breadcrumbs strong{color:#203f4e;font-size:15px;font-weight:800}
+ .sidebar nav button{min-height:43px}
+ .sidebar nav .ico svg{display:block;width:21px;height:21px}
+ .top-user-name{color:#203f4e;font-weight:700;font-size:12px;white-space:nowrap;margin-right:-10px}
+ #sign-out{background:#183b4b;border-color:#183b4b;color:#fff;padding:10px 16px}
+ #sign-out:hover{background:#27596a}
+}
+@media (max-width:1100px){.top-user-name{display:none}}
+@media (max-width:700px){.sidebar nav .ico svg{display:block;width:20px;height:20px}.top-user-name{display:none}}
